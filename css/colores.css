@@ -1,0 +1,51 @@
+/* Colores web de Troka Go. Modo claro por defecto. */
+:root {
+  --color-fondo: #FFFFFF;
+  --color-superficie: #F3EFE4;
+  --color-texto: #1E2C24;
+  --color-texto-suave: #55645B;
+  --color-borde: #D9D6CA;
+  --color-primario: #2F4A3A;
+  --color-sobre-primario: #F3EFE4;
+  --color-enlace: #196A68;
+  --color-acento: #A9471F;
+  --fuente-titulos: Anton, Impact, "Arial Narrow", sans-serif;
+  --fuente-texto: Barlow, "Segoe UI", Arial, sans-serif;
+  color-scheme: light;
+}
+
+/* Sigue el modo del dispositivo, salvo que la persona elija claro. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --color-fondo: #16211B;
+    --color-superficie: #22332A;
+    --color-texto: #F3EFE4;
+    --color-texto-suave: #B9C4BA;
+    --color-borde: #3A4F43;
+    --color-primario: #E8B52A;
+    --color-sobre-primario: #1E2C24;
+    --color-enlace: #5CC8BF;
+    --color-acento: #F0805A;
+    color-scheme: dark;
+  }
+}
+
+/* Elección manual de modo oscuro. */
+:root[data-tema="oscuro"] {
+  --color-fondo: #16211B;
+  --color-superficie: #22332A;
+  --color-texto: #F3EFE4;
+  --color-texto-suave: #B9C4BA;
+  --color-borde: #3A4F43;
+  --color-primario: #E8B52A;
+  --color-sobre-primario: #1E2C24;
+  --color-enlace: #5CC8BF;
+  --color-acento: #F0805A;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-texto);
+}
