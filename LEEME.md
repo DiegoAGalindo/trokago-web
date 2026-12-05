@@ -25,7 +25,7 @@ Netlify funciona igual: arrastras la carpeta `Web` en app.netlify.com/drop.
 
 ## Antes de publicar
 - **Correo:** la página muestra `hola@trokago.com`. Créalo antes de publicar. Con Cloudflare puedes usar **Email Routing** gratis para que los correos lleguen a tu correo personal.
-- **Canal de WhatsApp:** el botón "Unirme al canal" tiene un enlace provisional (`whatsapp.com/channel/PENDIENTE`). Crea el canal en WhatsApp (Novedades → Canales → Crear canal), copia su enlace y reemplázalo en `index.html`. Si no vas a tener canal, borra el bloque `<div class="canal">`.
+- **Canal de WhatsApp:** el bloque "Que no se te pase la salida" se quitó el 5 de diciembre de 2026 porque el canal aún no existe. Cuando Diego lo cree, se vuelve a poner un `<div class="canal">` con el enlace real después de la línea de `@trokago`; los estilos `.canal` siguen en `css/estilos.css`.
 - **Dibujo de Diego:** `img/diego.png` es el personaje dibujado. Se genera con `node herramientas/build-personaje.js` desde `Branding`.
 - **Enlaces:** revisa que `youtube.com/@trokago`, `instagram.com/trokago` y `tiktok.com/@trokago` abran tus cuentas.
 - **Hermes:** la foto es una simulación de la rotulación, con la placa tapada. Cuando Hermes esté rotulado, cámbiala por una foto real con la placa tapada.
