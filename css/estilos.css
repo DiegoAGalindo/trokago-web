@@ -109,6 +109,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .pie img { width: 160px; }
 .pie p { margin: 0; }
 
+/* Página 404 */
+.perdido { min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between; }
+.perdido-dentro { position: relative; z-index: 1; padding-bottom: 40px; }
+.perdido .portada-logo { width: 220px; margin-bottom: 32px; }
+.perdido .acciones { justify-content: center; }
+
 /* Teléfono y tableta */
 @media (max-width: 860px) {
   .menu a:not(.boton) { display: none; }

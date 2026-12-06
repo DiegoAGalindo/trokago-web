@@ -10,6 +10,14 @@ Sitio estático de Troka Go: una sola página en HTML y CSS, sin base de datos n
 | `css/estilos.css` | Diseño de la página. |
 | `js/tema.js` | Botón de modo claro u oscuro. |
 | `img/` | Logos, paisaje, ícono, imagen para compartir, Hermes e insignia. Se generan desde la carpeta Branding con `node herramientas/build-web-img.js`. |
+| `404.html` | Página que sale cuando alguien entra a una dirección que no existe. |
+| `robots.txt` | Les dice a los buscadores y a las IA que pueden leer todo el sitio, y dónde está el mapa. |
+| `sitemap.xml` | Mapa del sitio para los buscadores. Al agregar una página, añádela aquí y cambia la fecha `lastmod`. |
+| `llms.txt` | Resumen de Troka Go para los asistentes de IA. Mantenlo al día con los textos de la página. |
+
+## Buscadores e IA
+- En el `<head>` de `index.html` hay un bloque de datos estructurados (JSON-LD) con la marca, Diego y las redes oficiales. Si cambia una red, la descripción o el correo, cámbialo también ahí y en `llms.txt`.
+- Después de publicar, registra el sitio en Google Search Console y en Bing Webmaster Tools, y envía `https://trokago.com/sitemap.xml`.
 
 ## Cómo verla en tu computador
 Abre `index.html` con doble clic. Se abre en tu navegador.
